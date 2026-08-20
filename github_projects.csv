@@ -1,0 +1,101 @@
+name,owner,language,stars,forks,watchers,open_issues,created_date,updated_date,license
+tensorflow,tensorflow,C++,197075,76073,197075,3110,2015-11-07,2026-08-20,Apache License 2.0
+transformers,huggingface,Python,164279,34295,164279,2394,2018-10-29,2026-08-20,Apache License 2.0
+ML-For-Beginners,microsoft,Jupyter Notebook,89584,21996,89584,14,2021-03-03,2026-08-20,MIT License
+funNLP,fighting41love,Python,82560,15267,82560,52,2018-08-21,2026-08-20,No License
+awesome-machine-learning,josephmisiti,Python,74079,15614,74079,26,2014-07-15,2026-08-20,Other
+scikit-learn,scikit-learn,Python,66977,27293,66977,2124,2010-08-17,2026-08-20,"BSD 3-Clause ""New"" or ""Revised"" License"
+gradio,gradio-app,Python,43390,3577,43390,177,2018-12-19,2026-08-20,Apache License 2.0
+500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code,ashishpatel26,Unknown,36401,7445,36401,68,2021-01-02,2026-08-20,No License
+C-Plus-Plus,TheAlgorithms,C++,34589,7850,34589,29,2016-07-16,2026-08-20,MIT License
+netron,lutzroeder,JavaScript,33369,3172,33369,16,2010-12-26,2026-08-20,MIT License
+ML-From-Scratch,eriklindernoren,Python,32497,5430,32497,77,2017-02-05,2026-08-20,MIT License
+applied-ml,eugeneyan,Unknown,30068,3992,30068,8,2020-07-04,2026-08-20,MIT License
+machine-learning-for-software-engineers,ZuzooVn,Unknown,28864,6148,28864,32,2016-10-09,2026-08-19,Creative Commons Attribution Share Alike 4.0 International
+linkedin-skill-assessments-quizzes,Ebazhanov,Python,28804,12906,28804,21,2019-07-13,2026-08-20,GNU Affero General Public License v3.0
+cs249r_book,harvard-edge,Python,27961,3532,27961,25,2023-09-06,2026-08-20,Other
+shap,shap,Jupyter Notebook,25693,3741,25693,1010,2016-11-22,2026-08-19,MIT License
+homemade-machine-learning,trekhleb,Jupyter Notebook,24770,4194,24770,30,2018-11-01,2026-08-20,MIT License
+Paddle,PaddlePaddle,C++,24059,6013,24059,1504,2016-08-15,2026-08-20,Apache License 2.0
+best-of-ml-python,lukasmasuch,Unknown,23721,3143,23721,54,2020-11-29,2026-08-20,Creative Commons Attribution Share Alike 4.0 International
+C,TheAlgorithms,C,22330,4768,22330,18,2016-07-16,2026-08-19,GNU General Public License v3.0
+onnx,onnx,Python,21335,4003,21335,286,2017-09-07,2026-08-20,Apache License 2.0
+rasa,RasaHQ,Python,21297,4919,21297,153,2016-10-14,2026-08-20,Apache License 2.0
+video2x,k4yt3x,C++,20989,1821,20989,130,2018-02-24,2026-08-20,GNU Affero General Public License v3.0
+awesome-production-machine-learning,EthicalML,Unknown,20854,2590,20854,31,2018-08-15,2026-08-20,MIT License
+machine-learning-for-trading,stefan-jansen,Jupyter Notebook,20543,5537,20543,7,2018-05-09,2026-08-20,MIT License
+stanford-cs-229-machine-learning,afshinea,Unknown,20132,4249,20132,20,2018-08-04,2026-08-20,MIT License
+ml-agents,Unity-Technologies,C#,19639,4485,19639,20,2017-09-08,2026-08-20,Other
+LightGBM,lightgbm-org,C++,18701,4055,18701,511,2016-08-05,2026-08-20,MIT License
+ml-engineering,stas00,Python,18665,1202,18665,3,2020-09-02,2026-08-20,Creative Commons Attribution Share Alike 4.0 International
+Machine-Learning-Tutorials,ujjwalkarn,Unknown,18114,3969,18114,47,2015-09-12,2026-08-20,Creative Commons Zero v1.0 Universal
+ML-NLP,NLP-LOVE,Jupyter Notebook,17794,4627,17794,36,2019-07-05,2026-08-20,No License
+brpc,apache,C++,17587,4135,17587,460,2017-09-04,2026-08-20,Apache License 2.0
+ML-YouTube-Courses,dair-ai,Unknown,17376,2125,17376,21,2021-06-25,2026-08-20,Creative Commons Zero v1.0 Universal
+numpy-ml,ddbourgin,Python,16333,3744,16333,47,2019-04-06,2026-08-20,GNU General Public License v3.0
+transformers.js,huggingface,JavaScript,16260,1180,16260,276,2023-02-13,2026-08-20,Apache License 2.0
+mml-book.github.io,mml-book,Jupyter Notebook,15892,2844,15892,197,2017-12-08,2026-08-20,No License
+kubeflow,kubeflow,Unknown,15824,2691,15824,0,2017-11-30,2026-08-20,Apache License 2.0
+cheatsheets-ai,kailashahirwar,Unknown,15428,3372,15428,12,2017-05-24,2026-08-19,MIT License
+ggml,ggml-org,C++,15204,1783,15204,347,2022-09-18,2026-08-20,MIT License
+Qix,ty4z2008,Unknown,15187,4575,15187,0,2014-04-20,2026-08-20,Other
+imgaug,aleju,Python,14739,2450,14739,311,2015-07-10,2026-08-14,MIT License
+bullet3,bulletphysics,C++,14683,3088,14683,423,2011-04-12,2026-08-20,Other
+ChatterBot,gunthercox,Python,14510,4419,14510,72,2014-09-28,2026-08-20,"BSD 3-Clause ""New"" or ""Revised"" License"
+dlib,davisking,C++,14432,3442,14432,38,2014-01-29,2026-08-20,Boost Software License 1.0
+nni,microsoft,Python,14364,1852,14364,415,2018-06-01,2026-08-19,MIT License
+mit-deep-learning-book-pdf,janishar,Java,14200,2909,14200,12,2017-04-07,2026-08-20,No License
+ivy,unifyai,Python,14170,5463,14170,985,2021-01-19,2026-08-20,Other
+machine-learning-zoomcamp,DataTalksClub,Jupyter Notebook,13959,3096,13959,3,2020-04-17,2026-08-20,No License
+handson-ml3,ageron,Jupyter Notebook,13958,5253,13958,107,2022-02-19,2026-08-20,Apache License 2.0
+tvm,apache,Python,13672,3960,13672,236,2016-10-12,2026-08-20,Apache License 2.0
+Ai-Learn,tangyudi,Unknown,13272,2674,13272,20,2020-01-28,2026-08-20,No License
+deep-learning-drizzle,kmario23,HTML,12933,2988,12933,5,2018-11-26,2026-08-19,No License
+machine-learning-interview,khangich,Unknown,12784,2044,12784,9,2020-08-11,2026-08-19,No License
+python-machine-learning-book,rasbt,Jupyter Notebook,12641,4373,12641,13,2015-08-07,2026-08-17,MIT License
+predictionio,apache,Scala,12519,1898,12519,80,2013-01-25,2026-08-19,Apache License 2.0
+lime,marcotcr,JavaScript,12165,1847,12165,133,2016-03-15,2026-08-17,"BSD 2-Clause ""Simplified"" License"
+cleanlab,cleanlab,Python,11629,916,11629,121,2018-05-11,2026-08-20,Apache License 2.0
+dive-into-machine-learning,dive-into-machine-learning,Unknown,11391,1866,11391,0,2015-02-22,2026-08-20,Creative Commons Attribution 4.0 International
+MLAlgorithms,rushter,Python,11168,1769,11168,10,2016-10-05,2026-08-20,MIT License
+turicreate,apple,C++,11160,1118,11160,522,2017-12-01,2026-08-18,"BSD 3-Clause ""New"" or ""Revised"" License"
+amazon-sagemaker-examples,aws,Jupyter Notebook,10979,6961,10979,849,2017-10-23,2026-08-20,Apache License 2.0
+A-Curated-List-of-ML-System-Design-Case-Studies,Engineer1999,Unknown,10946,1679,10946,7,2024-05-18,2026-08-19,No License
+dolly,databrickslabs,Python,10804,1140,10804,5,2023-03-24,2026-08-20,Apache License 2.0
+doccano,doccano,Python,10749,1823,10749,395,2018-05-09,2026-08-20,MIT License
+mlcourse.ai,Yorko,Python,10690,5697,10690,3,2017-02-27,2026-08-20,Other
+machine-learning-systems-design,chiphuyen,HTML,10535,1632,10535,11,2019-11-24,2026-08-20,No License
+Machine-Learning,Jack-Cherish,Python,10371,5065,10371,7,2017-03-25,2026-08-19,No License
+machine-learning-notes,roboticcam,Jupyter Notebook,10335,1825,10335,28,2018-02-15,2026-08-20,No License
+3D-Machine-Learning,timzhang642,Unknown,10192,1797,10192,21,2017-08-12,2026-08-19,No License
+tpot,EpistasisLab,Jupyter Notebook,10051,1563,10051,312,2015-11-03,2026-08-18,GNU Lesser General Public License v3.0
+sktime,sktime,Python,9952,2297,9952,2405,2018-11-06,2026-08-20,"BSD 3-Clause ""New"" or ""Revised"" License"
+Stock-Prediction-Models,huseinzol05,Jupyter Notebook,9484,3048,9484,47,2017-12-18,2026-08-18,Apache License 2.0
+cog,replicate,Go,9459,695,9459,71,2021-02-26,2026-08-18,Apache License 2.0
+golearn,sjwhitworth,Go,9439,1165,9439,89,2013-12-26,2026-08-19,MIT License
+AIMLInterviews,alirezadir,Jupyter Notebook,9405,1656,9405,11,2021-01-31,2026-08-20,MIT License
+machinelearning,dotnet,C#,9350,1950,9350,1008,2018-05-03,2026-08-19,MIT License
+awesome-ml-for-cybersecurity,jivoi,Unknown,9301,1940,9301,33,2016-12-20,2026-08-20,Other
+awesome-project-ideas,NirantK,Unknown,9271,1291,9271,7,2017-08-19,2026-08-20,MIT License
+catboost,catboost,C++,9068,1319,9068,711,2017-07-18,2026-08-20,Apache License 2.0
+machine_learning_examples,lazyprogrammer,Python,8912,6405,8912,33,2014-07-31,2026-08-19,No License
+state-of-the-art-result-for-machine-learning-problems,RedditSota,Unknown,8895,1294,8895,14,2017-11-09,2026-08-17,Apache License 2.0
+pattern,clips,Python,8860,1558,8860,179,2011-05-03,2026-08-18,"BSD 3-Clause ""New"" or ""Revised"" License"
+financial-machine-learning,firmai,Python,8753,1409,8753,15,2019-03-21,2026-08-20,No License
+machinelearning,ljpzzz,Jupyter Notebook,8706,3687,8706,17,2016-05-12,2026-08-17,MIT License
+vowpal_wabbit,VowpalWabbit,C++,8706,1925,8706,1,2009-07-31,2026-08-20,Other
+MachineLearning_Python,lawlite19,Python,8580,2516,8580,10,2016-10-17,2026-08-20,MIT License
+Machine-Learning-Collection,aladdinpersson,Python,8486,2786,8486,118,2020-03-26,2026-08-19,MIT License
+approachingalmost,abhishekkrthakur,Unknown,8372,1122,8372,54,2020-07-04,2026-08-18,No License
+introduction_to_ml_with_python,amueller,Jupyter Notebook,8150,4670,8150,28,2016-05-29,2026-08-20,No License
+auto-sklearn,automl,Python,8126,1324,8126,207,2015-07-02,2026-08-17,"BSD 3-Clause ""New"" or ""Revised"" License"
+machine-learning-cheat-sheet,soulmachine,TeX,8041,1332,8041,11,2013-05-09,2026-08-19,No License
+cortex,cortexlabs,Go,8010,593,8010,131,2019-01-24,2026-08-14,Apache License 2.0
+machine-learning-roadmap,mrdbourke,Unknown,7893,1168,7893,12,2020-07-09,2026-08-15,MIT License
+machine-learning-yearning-cn,deeplearning-ai,CSS,7845,1500,7845,4,2018-06-19,2026-08-20,Other
+Machine-Learning-Specialization-Coursera,greyhatguy007,Jupyter Notebook,7791,3728,7791,26,2022-06-16,2026-08-20,MIT License
+Machine-learning-learning-notes,Vay-keen,Unknown,7762,1878,7762,28,2018-03-24,2026-08-19,No License
+awesome-youtubers,JoseDeFreitas,Markdown,7714,495,7714,2,2020-08-25,2026-08-20,Creative Commons Zero v1.0 Universal
+Learn_Machine_Learning_in_3_Months,llSourcell,Unknown,7606,2310,7606,19,2018-03-02,2026-08-18,No License
+h2o-3,h2oai,Jupyter Notebook,7495,2026,7495,2882,2014-03-03,2026-08-20,Apache License 2.0
+industry-machine-learning,firmai,Jupyter Notebook,7485,1249,7485,3,2019-05-03,2026-08-17,No License
